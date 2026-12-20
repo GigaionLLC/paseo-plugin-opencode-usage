@@ -113,6 +113,8 @@ export function toReport(info: Info): UsageReport {
 
   // opencode does not report the credit balance or auto top-up yet; say so instead of guessing.
   details.push({ id: "zen-credits", label: "Zen credits", value: "Not reported by opencode (see Console)" });
+  // opencode exposes no API for the Console privacy (training / retention) setting; point at it instead.
+  details.push({ id: "privacy", label: "Check privacy settings", value: "opencode.ai/console → Settings → Privacy" });
 
   return {
     status: "available",

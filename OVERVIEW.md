@@ -18,6 +18,7 @@ The plugin asks your local opencode server for its usage limits by running `open
 - **OpenCode Go (5-hour), (weekly) and (monthly)**: percent used and reset time for each Go limit. A limit that opencode reports as rate-limited turns red. Without a Go subscription it shows "OpenCode Go: Not subscribed".
 - **Zen budget**: each Console budget as dollars spent against its cap, with its period and reset time. With no budgets it shows "Zen budget: No cap set".
 - **Plan label**: the name of your OpenCode Console workspace.
+- **Check privacy settings**: where to find the Console privacy settings (Settings > Privacy), which control whether paid models that train on request data are blocked. opencode has no API that reports this setting, so the plugin cannot show whether it is on or off.
 
 ## Data and permissions
 

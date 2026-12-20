@@ -24,6 +24,7 @@ A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** l
 | **Zen budget** | A Console budget is set | $ spent / $ cap, per period, with reset time |
 | **Zen budget: No cap set** | No budgets | a text row |
 | **Zen credits: Not reported by opencode** | Always, for now | a text row: opencode does not expose the balance or auto top-up yet |
+| **Check privacy settings** | Always | a text row: where to check that models training on your data are blocked (opencode has no API for this setting) |
 | Plan label | Always | the Console workspace name |
 
 ## Screenshots by situation

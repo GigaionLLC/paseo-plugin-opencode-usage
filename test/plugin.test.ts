@@ -19,6 +19,7 @@ test("signed in, no Go, no budgets (the shape opencode returned 2026-12-20)", ()
       ["OpenCode Go", "Not subscribed"],
       ["Zen budget", "No cap set"],
       ["Zen credits", "Not reported by opencode (see Console)"],
+      ["Check privacy settings", "opencode.ai/console → Settings → Privacy"],
     ],
   );
 });
