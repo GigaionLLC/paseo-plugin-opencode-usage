@@ -10,10 +10,12 @@ A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** l
 > no OpenCode Go subscription and no budgets. The Go windows and budget bars are built from opencode's API schema and covered
 > by unit tests, but have not been seen with real Go or budget data yet.
 >
-> **Plan:** this plugin will not be listed in the registry. Paseo already ships a built-in "OpenCode Go" usage source
-> (`plugins/opencode-go-usage-source` in [getpaseo/paseo](https://github.com/getpaseo/paseo)), and a plugin cannot replace or hide
-> it. Once tested with Go and a budget, the parts the built-in lacks (Console budgets, the credits note, the privacy row) are meant
-> to be proposed upstream to that source, starting with a GitHub Discussion as Paseo's contributing guide asks.
+> **Plan:** once every situation below has been seen live (OpenCode Go and a Zen budget included), this plugin will be
+> submitted to the [Paseo plugin registry](https://paseo.sh/plugins).
+>
+> **Note:** Paseo also ships a built-in "OpenCode Go" usage source, which shows only the Go meters. A plugin cannot replace or
+> hide it, so with OpenCode on the daemon's PATH you see both cards; this plugin adds the workspace, Zen budgets, the credits
+> note and the privacy row.
 
 <p align="center">
   <img src="assets/screenshots/1-no-go-no-budget.png" alt="The OpenCode card in Paseo's Usage list: workspace Personal, OpenCode Go Not subscribed, Zen budget No cap set, Zen credits Not reported by opencode (see Console), Check privacy settings opencode.ai/console → Settings → Privacy" width="720">
