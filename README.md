@@ -6,6 +6,10 @@
 
 A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** list: your **OpenCode Go** 5-hour, weekly and monthly limits, and the spending caps (**budgets**) of your OpenCode Console workspace, which apply to **Zen** pay-as-you-go models.
 
+> **Status: internal testing, not in the Paseo plugin registry.** Tested live only with a signed-in Console workspace that has
+> no OpenCode Go subscription and no budgets. The Go windows and budget bars are built from opencode's API schema and covered
+> by unit tests, but have not been seen with real Go or budget data yet.
+
 ## What it shows
 
 | Item | When | Shown as |
