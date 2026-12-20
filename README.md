@@ -11,8 +11,8 @@ A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** l
 > by unit tests, but have not been seen with real Go or budget data yet.
 
 <p align="center">
-  <img src="assets/screenshots/1-no-go-no-budget.png" alt="The OpenCode card in Paseo's Usage list: workspace Personal, OpenCode Go Not subscribed, Zen budget No cap set, Zen credits Not reported by opencode (see Console)" width="720">
-  <br><sub>Real screenshot from the Paseo app, 2026-12-20: signed in, no OpenCode Go subscription, no Zen budget.</sub>
+  <img src="assets/screenshots/1-no-go-no-budget.png" alt="The OpenCode card in Paseo's Usage list: workspace Personal, OpenCode Go Not subscribed, Zen budget No cap set, Zen credits Not reported by opencode (see Console), Check privacy settings opencode.ai/console → Settings → Privacy" width="720">
+  <br><sub>Real screenshot from the Paseo app, 2026-12-20 (v0.1.1): signed in, no OpenCode Go subscription, no Zen budget.</sub>
 </p>
 
 ## What it shows
@@ -33,7 +33,7 @@ Every image here is a real screenshot of the plugin in the Paseo app, taken in t
 
 | # | Situation | Account state when taken | Screenshot |
 |---|---|---|---|
-| 1 | Signed in, no Go, no Zen budget | Console workspace signed in; no OpenCode Go; no budgets; $0 Zen credits; auto top-up off (the last two are not visible to the plugin) | [1-no-go-no-budget.png](assets/screenshots/1-no-go-no-budget.png) (2026-12-20) |
+| 1 | Signed in, no Go, no Zen budget | Console workspace signed in; no OpenCode Go; no budgets; $0 Zen credits; auto top-up off (the last two are not visible to the plugin) | [1-no-go-no-budget.png](assets/screenshots/1-no-go-no-budget.png) (2026-12-20, v0.1.1) |
 | 2 | OpenCode Go subscribed, under its limits | | not captured yet |
 | 3 | OpenCode Go rate-limited (a window at 100%) | | not captured yet |
 | 4 | Zen budget set, no Go | | not captured yet |
