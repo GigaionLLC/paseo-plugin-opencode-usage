@@ -68,7 +68,8 @@ export function toReport(info: Info): UsageReport {
   if (info.go) {
     for (const spec of GO_WINDOWS) {
       const meter = info.go[spec.key];
-      const pct = round(meter.percent, 1);
+      // Paseo shows whole percents (Math.round): below the limit, never report a value that rounds to 100.
+      const pct = meter.limited || meter.percent >= 100 ? 100 : Math.min(round(Math.max(0, meter.percent), 1), 99.4);
       const window = windowFromUsedPct({
         id: spec.id,
         label: spec.label,

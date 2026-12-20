@@ -1,7 +1,7 @@
 {
   "name": "paseo-plugin-opencode-usage",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Paseo plugin: OpenCode Go usage windows and Zen budgets in Paseo's Usage list",
   "license": "MIT",
   "repository": {

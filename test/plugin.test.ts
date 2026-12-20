@@ -95,3 +95,20 @@ test("binary resolution prefers OPENCODE_BIN", async () => {
   assert.equal(await resolveOpencodeBin({ OPENCODE_BIN: "/opt/oc" }), "/opt/oc");
   assert.ok((await resolveOpencodeBin({})).endsWith("opencode"));
 });
+
+test("a Go window just under its limit never reads as 100%", () => {
+  const report = reportFromResponse({
+    data: {
+      workspace: WORKSPACE,
+      go: {
+        rolling: { percent: 99.6, limited: false, resetsAt: RESET },
+        weekly: { percent: 97, limited: true, resetsAt: RESET },
+        monthly: { percent: 100, limited: false, resetsAt: RESET },
+      },
+      budgets: [],
+    },
+  });
+  assert.equal(report.status, "available");
+  if (report.status !== "available") return;
+  assert.deepEqual(report.windows.map((w) => [w.usedPct, w.remainingPct]), [[99.4, 0.6], [100, 0], [100, 0]]);
+});
