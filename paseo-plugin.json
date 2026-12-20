@@ -2,7 +2,9 @@
   "id": "opencode-usage",
   "name": "OpenCode usage",
   "description": "Shows your OpenCode Go 5-hour, weekly and monthly usage and your OpenCode Console (Zen) budgets in Paseo's Usage list",
-  "media": [],
+  "media": [
+    "assets/screenshots/1-no-go-no-budget.png"
+  ],
   "requirements": {
     "paseo": ">=0.21.6"
   }

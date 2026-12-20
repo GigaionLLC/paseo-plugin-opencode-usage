@@ -23,7 +23,8 @@
     "server/",
     "LICENSE",
     "assets/*.png",
-    "README.md"
+    "README.md",
+    "assets/screenshots/*.png"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",

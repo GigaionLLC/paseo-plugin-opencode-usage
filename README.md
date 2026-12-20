@@ -10,6 +10,11 @@ A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** l
 > no OpenCode Go subscription and no budgets. The Go windows and budget bars are built from opencode's API schema and covered
 > by unit tests, but have not been seen with real Go or budget data yet.
 
+<p align="center">
+  <img src="assets/screenshots/1-no-go-no-budget.png" alt="The OpenCode card in Paseo's Usage list: workspace Personal, OpenCode Go Not subscribed, Zen budget No cap set, Zen credits Not reported by opencode (see Console)" width="720">
+  <br><sub>Real screenshot from the Paseo app, 2026-12-20: signed in, no OpenCode Go subscription, no Zen budget.</sub>
+</p>
+
 ## What it shows
 
 | Item | When | Shown as |
@@ -20,6 +25,20 @@ A [Paseo](https://paseo.sh) plugin that adds **OpenCode** to Paseo's **Usage** l
 | **Zen budget: No cap set** | No budgets | a text row |
 | **Zen credits: Not reported by opencode** | Always, for now | a text row: opencode does not expose the balance or auto top-up yet |
 | Plan label | Always | the Console workspace name |
+
+## Screenshots by situation
+
+Every image here is a real screenshot of the plugin in the Paseo app, taken in the account state described. Situations not captured yet have no image.
+
+| # | Situation | Account state when taken | Screenshot |
+|---|---|---|---|
+| 1 | Signed in, no Go, no Zen budget | Console workspace signed in; no OpenCode Go; no budgets; $0 Zen credits; auto top-up off (the last two are not visible to the plugin) | [1-no-go-no-budget.png](assets/screenshots/1-no-go-no-budget.png) (2026-12-20) |
+| 2 | OpenCode Go subscribed, under its limits | | not captured yet |
+| 3 | OpenCode Go rate-limited (a window at 100%) | | not captured yet |
+| 4 | Zen budget set, no Go | | not captured yet |
+| 5 | OpenCode Go and a Zen budget | | not captured yet |
+| 6 | Not signed in to OpenCode Console | | not captured yet |
+| 7 | opencode server not running | | not captured yet |
 
 ## How it works
 
@@ -88,6 +107,7 @@ paseo plugin logs opencode-usage
 | `server/cli.ts` | Finds the opencode CLI and runs `opencode api` |
 | `server/report.ts` | Validates opencode's response and maps it to a Paseo usage report |
 | `test/plugin.test.ts` | Mapping, error and CLI tests with a fake runner |
+| `assets/screenshots/` | Real screenshots, one per situation (see above) |
 
 ## License
 
